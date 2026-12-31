@@ -37,4 +37,10 @@ the only branch, since this repository never releases. A template takes effect o
     README.md            What this repository is and why it is named as it is.
     .gitignore           Files kept out of the tree.
     .gitattributes       Line endings, set by the repository.
+    .github/
+        ISSUE_TEMPLATE/
+            bug.md       Bug report: Problem, Steps, Where, Proposed Fix, Done When.
+            feature.md   Feature request: Problem, Reference, Proposed Fix, Done When.
+            task.md      Task: Problem, Proposed Fix, Done When.
+            config.yml   Keeps a blank issue on offer beside the three templates.
 ```
